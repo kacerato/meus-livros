@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Meus Livros",
+  "short_name": "Meus Livros",
+  "description": "Sua estante, seu ritmo.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5faff",
+  "theme_color": "#e1f0ff",
+  "icons": [
+    {"src":"./assets/logo.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}

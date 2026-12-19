@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+out/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.env
+.env*
+*-private*
+*privado*
+local.properties
+.DS_Store
