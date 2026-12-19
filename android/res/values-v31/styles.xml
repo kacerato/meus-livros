@@ -1,0 +1,10 @@
+<resources>
+  <style name="MeusLivrosTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowActionModeOverlay">true</item>
+    <item name="android:windowBackground">#E8F6FF</item>
+    <item name="android:colorAccent">#226789</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:windowSplashScreenBackground">#E8F6FF</item>
+    <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_books</item>
+  </style>
+</resources>

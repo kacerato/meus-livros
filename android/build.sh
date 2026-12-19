@@ -11,7 +11,7 @@ fi
 : "${SIGN_KEYSTORE:?Set SIGN_KEYSTORE to your release key store}"
 : "${SIGN_KS_PASS:?Export SIGN_KS_PASS as the keystore password}"
 stage="$(mktemp -d)"; trap 'rm -rf "$stage"' EXIT
-out="${1:-$root/dist/meus-livros-1.0.0.apk}"
+out="${1:-$root/dist/meus-livros-1.0.1.apk}"
 mkdir -p "$stage/assets/web" "$stage/classes" "$stage/dex" "$(dirname "$out")"
 for f in index.html styles.css app.js data.mjs manifest.webmanifest pwa.js sw.js; do
   cp "$root/$f" "$stage/assets/web/"

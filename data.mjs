@@ -33,7 +33,9 @@ const catalog=[
  ['olhos','Olhos d’Água','Conceição Evaristo','Contos em torno de memória, afeto e sobrevivência, com vozes que permanecem depois da última página.',['contos','memória','família']],
  ['sherlock','Um Estudo em Vermelho','Arthur Conan Doyle','O primeiro encontro de Holmes e Watson dá início a uma investigação em Londres.',['clássico','mistério','investigação']],
  ['hobbit','O Hobbit','J. R. R. Tolkien','Um hobbit sai do conforto de casa para acompanhar uma companhia de anões em uma jornada.',['fantasia','aventura','amizade']],
- ['aviador','O Pequeno Príncipe','Antoine de Saint-Exupéry','Um encontro no deserto vira uma conversa sobre amizade, cuidado e o jeito como adultos enxergam o mundo.',['fantasia','amizade','introspectivo']]
+ ['david-copperfield','David Copperfield','Charles Dickens','Um romance de formação que segue David da infância à vida adulta. A escola, as amizades, a família e os amores ganham peso próprio ao longo da vida dele.',['clássico','juventude','amizade','família','escola','romance']],
+ ['amiga-genial','A Amiga Genial','Elena Ferrante','Duas amigas crescem num bairro de Nápoles. A escola abre caminhos diferentes para elas, enquanto famílias e vizinhos continuam marcando cada escolha.',['juventude','amizade','família','escola','identidade']],
+ ['grandes-esperancas','Grandes Esperanças','Charles Dickens','Pip narra como a expectativa de subir na vida muda seus afetos, amizades e a relação com quem o criou.',['clássico','juventude','família','romance','memória']]
 ].map(([id,title,author,description,tags])=>book({id,title,author,description,tags}));
 export const demoBooks=[...catalog.slice(0,4)].map((b,i)=>({...b,status:['reading','want','done','want'][i],totalPages:i===0?224:null,page:i===0?72:null}));
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
